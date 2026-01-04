@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="sidebar">
+    <h2>Swiftday</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="collections.html">Collections</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <!-- Header -->
+    <div style="text-align:center; padding:50px; background: linear-gradient(to right, #6a11cb, #2575fc); color:white;">
+      <h1 style="margin-bottom:10px;">Contact Us</h1>
+      <p>We would love to hear from you!</p>
+    </div>
+
+    <!-- Contact Container -->
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; padding:50px; gap:50px;">
+      <!-- Contact Form -->
+      <div style="background:white; padding:30px; border-radius:20px; box-shadow:0 10px 20px rgba(0,0,0,0.1); min-width:300px; max-width:400px;">
+        <form>
+          <input type="text" name="name" placeholder="Your Name" required style="width:100%; padding:12px; border-radius:20px; border:none; outline:none; margin-bottom:15px;">
+          <input type="email" name="email" placeholder="Your Email" required style="width:100%; padding:12px; border-radius:20px; border:none; outline:none; margin-bottom:15px;">
+          <input type="text" name="subject" placeholder="Subject" style="width:100%; padding:12px; border-radius:20px; border:none; outline:none; margin-bottom:15px;">
+          <textarea name="message" placeholder="Your Message" rows="5" required style="width:100%; padding:12px; border-radius:20px; border:none; outline:none; margin-bottom:15px;"></textarea>
+          <button type="submit" style="width:100%; padding:12px; border:none; border-radius:25px; background:#2575fc; color:white; font-size:16px; cursor:pointer;">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Info -->
+      <div style="background:white; padding:30px; border-radius:20px; box-shadow:0 10px 20px rgba(0,0,0,0.1); min-width:300px; max-width:400px;">
+        <h2 style="color:#2575fc; margin-bottom:15px;">Get in Touch</h2>
+        <p><b>Email:</b> info@example.com</p>
+        <p><b>Phone:</b> +91 1234567890</p>
+        <p><b>Address:</b> 123, Street Name, City, Country</p>
+      </div>
+    </div>
+  </main>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <h2>Swiftday Gadgets</h2>
+  <p>© 2026 YourCompany. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
